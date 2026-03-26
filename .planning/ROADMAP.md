@@ -10,6 +10,13 @@
 
 **Requirements:** AUTH-01, AUTH-02, AUTH-03, AUTH-04
 
+**Plans:** 3 plans
+
+Plans:
+- [ ] 01-01-PLAN.md — Backend scaffolding: FastAPI, User model, auth endpoints, test infra
+- [ ] 01-02-PLAN.md — Frontend scaffolding: Next.js, NextAuth.js 5, Google OAuth, login page, middleware
+- [ ] 01-03-PLAN.md — Integration verification: smoke tests + human OAuth flow verification
+
 **Success Criteria:**
 1. Next.js frontend and FastAPI backend run locally
 2. User can sign in with Google and sees a landing page
