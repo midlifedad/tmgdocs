@@ -15,7 +15,7 @@
 Plans:
 - [ ] 01-01-PLAN.md — Backend config, DB session, User model, FastAPI app with health endpoint
 - [ ] 01-02-PLAN.md — Backend auth API endpoints + pytest test infrastructure
-- [ ] 01-03-PLAN.md — Frontend scaffolding: Next.js project, configs, CSS, UI components
+- [x] 01-03-PLAN.md — Frontend scaffolding: Next.js project, configs, CSS, UI components
 - [ ] 01-04-PLAN.md — Frontend auth: NextAuth.js 5, Google OAuth, middleware, proxy, login/landing pages
 - [ ] 01-05-PLAN.md — Integration verification: smoke tests + human OAuth flow verification
 

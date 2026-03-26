@@ -9,8 +9,8 @@
 
 - [ ] **AUTH-01**: User can sign in with Google OAuth
 - [ ] **AUTH-02**: Only themany.com domain users can access the app
-- [ ] **AUTH-03**: Unauthenticated users are redirected to login page
-- [ ] **AUTH-04**: User session persists across browser refresh
+- [x] **AUTH-03**: Unauthenticated users are redirected to login page
+- [x] **AUTH-04**: User session persists across browser refresh
 
 ### Folders
 
@@ -65,8 +65,8 @@
 |-------------|-------|--------|
 | AUTH-01 | Phase 1 | Pending |
 | AUTH-02 | Phase 1 | Pending |
-| AUTH-03 | Phase 1 | Pending |
-| AUTH-04 | Phase 1 | Pending |
+| AUTH-03 | Phase 1 | Complete |
+| AUTH-04 | Phase 1 | Complete |
 | FOLD-01 | Phase 2 | Pending |
 | FOLD-02 | Phase 2 | Pending |
 | FOLD-03 | Phase 2 | Pending |
@@ -88,4 +88,4 @@
 
 ---
 *Requirements defined: 2026-03-13*
-*Last updated: 2026-03-13 after initial definition*
+*Last updated: 2026-03-26 after plan 01-03 completion (AUTH-03, AUTH-04 complete)*
