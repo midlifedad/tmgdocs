@@ -4,7 +4,7 @@ Google OAuth is handled by NextAuth.js on the frontend. The backend trusts
 the X-User-Email header set by the authenticated frontend session.
 """
 
-from datetime import datetime
+from datetime import datetime, timezone
 from typing import Optional
 
 from fastapi import APIRouter, Depends, Header, HTTPException
@@ -52,7 +52,7 @@ def get_current_user(
         db.refresh(user)
 
     # Update last_login_at
-    user.last_login_at = datetime.utcnow()
+    user.last_login_at = datetime.now(timezone.utc)
     db.commit()
     db.refresh(user)
 
