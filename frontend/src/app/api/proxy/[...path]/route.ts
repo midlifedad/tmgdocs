@@ -11,8 +11,8 @@ import { auth } from "@/lib/auth";
 const BACKEND_URL = process.env.BACKEND_URL || "http://localhost:3030";
 
 async function proxyRequest(req: NextRequest, path: string[]) {
-  // Backend requires trailing slashes
-  const targetPath = `/api/${path.join("/")}/`;
+  // Build target path without trailing slash (backend has redirect_slashes=False)
+  const targetPath = `/api/${path.join("/")}`;
   const url = new URL(targetPath, BACKEND_URL);
 
   // Copy query params
