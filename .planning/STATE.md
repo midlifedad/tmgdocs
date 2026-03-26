@@ -6,13 +6,13 @@ See: .planning/PROJECT.md (updated 2026-03-13)
 
 **Core value:** Users can quickly share and view HTML documents with their team via a clean, full-screen viewer with direct links
 **Current focus:** Phase 1 — Project Scaffolding + Google Auth
-**Current plan:** 01-04 (next to execute)
+**Current plan:** 01-05 (next to execute)
 
 ## Phase Status
 
 | # | Phase | Status |
 |---|-------|--------|
-| 1 | Project Scaffolding + Google Auth | In progress (3/5 plans complete: 01-01, 01-02, 01-03) |
+| 1 | Project Scaffolding + Google Auth | In progress (4/5 plans complete: 01-01, 01-02, 01-03, 01-04) |
 | 2 | Folders + Document Management | Not started |
 | 3 | HTML Upload + Viewer + Sharing | Not started |
 
@@ -26,6 +26,10 @@ See: .planning/PROJECT.md (updated 2026-03-13)
 - Set DATABASE_URL env var before app imports in conftest for test isolation (plan 01-02)
 - Email stored as lowercase in DB for case-insensitive uniqueness (plan 01-02)
 - Auto-create user derives name from email prefix (plan 01-02)
+- Domain restriction via both Google hd param (UI hint) and signIn callback email check (enforcement) (plan 01-04)
+- API proxy injects X-User-Email from NextAuth session server-side, not client-side (plan 01-04)
+- Simplified ApiClient with no domain-specific APIs -- will extend in Phase 2 (plan 01-04)
+- Google OAuth credentials left as placeholders -- not found in swarmify keys (plan 01-04)
 
 ## Performance Metrics
 
@@ -34,6 +38,7 @@ See: .planning/PROJECT.md (updated 2026-03-13)
 | 01-01 | 2min | 2 | 18 |
 | 01-02 | 3min | 1 | 5 |
 | 01-03 | 2min | 1 | 10 |
+| 01-04 | 4min | 2 | 10 |
 
 ## Reference Project
 
@@ -41,8 +46,8 @@ TMG board (midlifedad/tmg-board) cloned at `/Users/amirhaque/Files/swarmify/agen
 
 ## Last Session
 
-- **Stopped at:** Completed 01-02-PLAN.md
-- **Timestamp:** 2026-03-26T21:40:40Z
+- **Stopped at:** Completed 01-04-PLAN.md
+- **Timestamp:** 2026-03-26T21:41:54Z
 
 ---
-*Last updated: 2026-03-26 after completing plan 01-02*
+*Last updated: 2026-03-26 after completing plan 01-04*
